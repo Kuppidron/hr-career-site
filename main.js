@@ -1,23 +1,34 @@
-document.addEventListener('DOMContentLoaded', () => {
-    const noteEl = document.getElementById('selected-service-note');
+document.addEventListener("DOMContentLoaded", () => {
+  const header = document.querySelector(".header");
+  const navLinks = document.querySelectorAll(".nav a[href^='#']");
+  const sections = document.querySelectorAll("section[id]");
 
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            const targetId = this.getAttribute('href');
-            if (targetId === '#') return;
+  const updateHeaderShadow = () => {
+    if (!header) return;
+    header.classList.toggle("header--scrolled", window.scrollY > 12);
+  };
 
-            const serviceName = this.getAttribute('data-service');
-            if (serviceName && noteEl) {
-                noteEl.textContent = `Выбран формат: «${serviceName}». Ближайшая запись — 8 декабря 2026.`;
-            }
+  const updateActiveSection = () => {
+    const scrollPos = window.scrollY + 140;
+    let currentId = "";
 
-            const targetElement = document.querySelector(targetId);
-            if (targetElement) {
-                e.preventDefault();
-                targetElement.scrollIntoView({
-                    behavior: 'smooth'
-                });
-            }
-        });
+    sections.forEach((section) => {
+      if (scrollPos >= section.offsetTop) {
+        currentId = section.getAttribute("id") || "";
+      }
     });
+
+    navLinks.forEach((link) => {
+      const targetId = (link.getAttribute("href") || "").replace("#", "");
+      link.classList.toggle("is-active", Boolean(currentId) && targetId === currentId);
+    });
+  };
+
+  updateHeaderShadow();
+  updateActiveSection();
+
+  window.addEventListener("scroll", () => {
+    updateHeaderShadow();
+    updateActiveSection();
+  }, { passive: true });
 });
