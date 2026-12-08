@@ -73,7 +73,6 @@ document.addEventListener("DOMContentLoaded", () => {
     closeBtn.addEventListener("click", closeDrawer);
   }
 
-  // При клике на «Записаться» / «Обсудить задачу» раскрываем форму, подставляем тариф и скроллим
   document.querySelectorAll("a[href='#bottom-cta']").forEach((link) => {
     link.addEventListener("click", (e) => {
       const card = link.closest(".tariff-card");
