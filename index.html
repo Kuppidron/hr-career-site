@@ -1,138 +1,72 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CAREER LAB HR — Карьерный консультант</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <header class="header">
-    <div class="container header__inner">
-      <a class="logo" href="#top">CAREER LAB HR <span>15+</span></a>
-      <nav class="nav">
-        <a href="#help">С чем помогу</a>
-        <a href="#formats">Форматы</a>
-        <a href="#cases">Результаты</a>
-      </nav>
-      <a class="btn btn--primary" href="#contact">Записаться</a>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="container hero__grid">
-        <div class="hero__content">
-          <p class="eyebrow">15 лет в HR • 8 лет в карьерном консультировании</p>
-          <h1>Карьерный консультант для руководителей, топ-менеджеров и экспертов.</h1>
-          <p class="lead">
-            Помогаю выстроить сильное позиционирование, подготовиться к сложным собеседованиям
-            и выйти на новый уровень дохода.
-          </p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="#contact">Выбрать формат работы</a>
-            <a class="btn btn--ghost" href="#help">С чем я помогаю</a>
-          </div>
-
-          <div class="metrics">
-            <div class="metric-card">
-              <div class="metric-card__value">5400+</div>
-              <p>Подготовленных резюме и сопроводительных писем из фактов, точных фраз и убедительных достижений.</p>
-            </div>
-            <div class="metric-card">
-              <div class="metric-card__value">3800+</div>
-              <p>Индивидуальных встреч по поиску работы и интервью — клиенты рекомендуют знакомым и коллегам.</p>
-            </div>
-          </div>
-        </div>
-
-        <aside class="expert-card" id="cases">
-          <div class="expert-card__photo">Фото эксперта</div>
-          <h2>Карьерный консультант</h2>
-          <p class="expert-card__meta">15 лет в HR • 8 лет в консультировании</p>
-          <p>
-            Трудоустройство топ-менеджеров, руководителей и экспертов в крупные компании:
-            Газпром, Сибур, Роснефть, Яндекс, Сбер, ВТБ, Данон и др.
-          </p>
-          <a class="btn btn--secondary" href="#contact">Обсудить задачу</a>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section" id="help">
-      <div class="container">
-        <div class="section__head">
-          <h2>С чем помогу</h2>
-          <p>Системная работа под вашу цель — от аудита резюме до уверенного прохождения сложных интервью.</p>
-        </div>
-
-        <div class="cards">
-          <article class="card">
-            <span class="card__num">01</span>
-            <h3>Подготовка к смене работы и рост дохода</h3>
-            <p>Выстроим стратегию выхода на рынок, сократим время поиска и усилим переговорную позицию по офферу.</p>
-          </article>
-
-          <article class="card">
-            <span class="card__num">02</span>
-            <h3>Пошаговый карьерный план</h3>
-            <p>Составим понятный маршрут развития на 6–12 месяцев под вашу цель внутри компании или на внешнем рынке.</p>
-          </article>
-
-          <article class="card">
-            <span class="card__num">03</span>
-            <h3>Аудит и убедительное резюме</h3>
-            <p>Упакуем опыт в сильные метрики и результаты, чтобы рекрутеры и заказчики видели в вас сильного кандидата.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="section section--alt" id="formats">
       <div class="container">
         <div class="section__head">
-          <h2>Форматы работы</h2>
-          <p>Выберите разовую консультацию или комплексное сопровождение под ключ.</p>
+          <h2>Тарифы и форматы работы</h2>
+          <p>Выберите подходящий формат консультации или пакет сопровождения под вашу задачу.</p>
         </div>
 
-        <div class="cards">
-          <article class="card">
+        <div class="cards tariffs-grid">
+          <article class="card tariff-card">
             <h3>Карьерная консультация</h3>
-            <p>Разбор текущей ситуации, точек роста, целевых ролей и следующих шагов на 60–90 минут.</p>
+            <p>Консультация для ответов на вопросы по теме поиска работы и развития карьеры.</p>
+            <p class="tariff-card__date">Ближайшая запись 8 декабря 2026</p>
+            <div class="tariff-card__price">
+              <span class="price-current">10 000 ₽</span>
+            </div>
+            <a class="btn btn--primary" href="#contact">Записаться</a>
           </article>
-          <article class="card">
-            <h3>Резюме и позиционирование</h3>
-            <p>Глубокое интервью, сбор достижений и подготовка резюме под вашу целевую позицию.</p>
+
+          <article class="card tariff-card">
+            <h3>Подготовка к поиску работы «под ключ» (3 встречи)</h3>
+            <p>Пакет из 3-х консультаций для формирования карьерной цели и стратегии поиска работы, разработки продающего резюме и сопроводительного письма, подготовки к интервью или репетиции собеседования онлайн.</p>
+            <p class="tariff-card__date">Ближайшая запись 8 декабря 2026</p>
+            <div class="tariff-card__price">
+              <span class="price-old">33 000 ₽</span>
+              <span class="price-current">28 000 ₽</span>
+            </div>
+            <a class="btn btn--primary" href="#contact">Записаться</a>
           </article>
-          <article class="card">
-            <h3>Сопровождение до оффера</h3>
-            <p>Полный цикл подготовки к собеседованиям, кейсам и финальным переговорам о зарплате.</p>
+
+          <article class="card tariff-card">
+            <h3>Готовое резюме + сопроводительное письмо</h3>
+            <p>Консультация для создания эффективного резюме и продающего сопроводительного письма.</p>
+            <p class="tariff-card__date">Ближайшая запись 8 декабря 2026</p>
+            <div class="tariff-card__price">
+              <span class="price-current">12 000 ₽</span>
+            </div>
+            <a class="btn btn--primary" href="#contact">Записаться</a>
+          </article>
+
+          <article class="card tariff-card">
+            <h3>Готовое резюме + сопроводительное письмо + карьерная консультация</h3>
+            <p>Консультация для получения ответов на вопросы по теме поиска работы и развития карьеры, создания эффективного резюме и продающего сопроводительного письма.</p>
+            <p class="tariff-card__date">Ближайшая запись 8 декабря 2026</p>
+            <div class="tariff-card__price">
+              <span class="price-old">22 000 ₽</span>
+              <span class="price-current">15 000 ₽</span>
+            </div>
+            <a class="btn btn--primary" href="#contact">Записаться</a>
+          </article>
+
+          <article class="card tariff-card">
+            <h3>Готовое резюме</h3>
+            <p>Консультация для создания эффективного резюме.</p>
+            <p class="tariff-card__date">Ближайшая запись 8 декабря 2026</p>
+            <div class="tariff-card__price">
+              <span class="price-current">10 000 ₽</span>
+            </div>
+            <a class="btn btn--primary" href="#contact">Записаться</a>
+          </article>
+
+          <article class="card tariff-card">
+            <h3>Подготовка к интервью или репетиция собеседования онлайн</h3>
+            <p>Консультация для эффективной подготовки к HR-интервью или репетиции собеседования онлайн.</p>
+            <p class="tariff-card__date">Ближайшая запись 8 декабря 2026</p>
+            <div class="tariff-card__price">
+              <span class="price-current">11 000 ₽</span>
+            </div>
+            <a class="btn btn--primary" href="#contact">Записаться</a>
           </article>
         </div>
       </div>
     </section>
-
-    <section class="section cta" id="contact">
-      <div class="container cta__box">
-        <div>
-          <h2>Запись на консультацию</h2>
-          <p>Напишите коротко о вашей цели и текущей роли — подберём удобное время для встречи.</p>
-        </div>
-        <a class="btn btn--primary" href="https://t.me/your_username" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer__inner">
-      <span>CAREER LAB HR</span>
-      <span>© 2026 Все права защищены</span>
-    </div>
-  </footer>
-
-  <script src="main.js"></script>
-</body>
-</html>
