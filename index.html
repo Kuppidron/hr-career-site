@@ -18,7 +18,7 @@
         <a href="#formats">Тарифы</a>
         <a href="#cases">Результаты</a>
       </nav>
-      <a class="btn btn--primary" href="#contact">Записаться</a>
+      <a class="btn btn--primary" href="#booking-form">Записаться</a>
     </div>
   </header>
 
@@ -57,7 +57,7 @@
             Трудоустройство топ-менеджеров, руководителей и экспертов в крупные компании:
             Газпром, Сибур, Роснефть, Яндекс, Сбер, ВТБ, Данон и др.
           </p>
-          <a class="btn btn--secondary" href="#contact">Обсудить задачу</a>
+          <a class="btn btn--secondary" href="#booking-form">Обсудить задачу</a>
         </aside>
       </div>
     </section>
@@ -106,7 +106,7 @@
             <div class="tariff-card__price">
               <span class="price-current">10 000 ₽</span>
             </div>
-            <a class="btn btn--primary" href="#contact">Записаться</a>
+            <a class="btn btn--primary" href="#booking-form">Записаться</a>
           </article>
 
           <article class="card tariff-card">
@@ -117,7 +117,7 @@
               <span class="price-old">33 000 ₽</span>
               <span class="price-current">28 000 ₽</span>
             </div>
-            <a class="btn btn--primary" href="#contact">Записаться</a>
+            <a class="btn btn--primary" href="#booking-form">Записаться</a>
           </article>
 
           <article class="card tariff-card">
@@ -127,7 +127,7 @@
             <div class="tariff-card__price">
               <span class="price-current">12 000 ₽</span>
             </div>
-            <a class="btn btn--primary" href="#contact">Записаться</a>
+            <a class="btn btn--primary" href="#booking-form">Записаться</a>
           </article>
 
           <article class="card tariff-card">
@@ -138,7 +138,7 @@
               <span class="price-old">22 000 ₽</span>
               <span class="price-current">15 000 ₽</span>
             </div>
-            <a class="btn btn--primary" href="#contact">Записаться</a>
+            <a class="btn btn--primary" href="#booking-form">Записаться</a>
           </article>
 
           <article class="card tariff-card">
@@ -148,7 +148,7 @@
             <div class="tariff-card__price">
               <span class="price-current">10 000 ₽</span>
             </div>
-            <a class="btn btn--primary" href="#contact">Записаться</a>
+            <a class="btn btn--primary" href="#booking-form">Записаться</a>
           </article>
 
           <article class="card tariff-card">
@@ -158,17 +158,68 @@
             <div class="tariff-card__price">
               <span class="price-current">11 000 ₽</span>
             </div>
-            <a class="btn btn--primary" href="#contact">Записаться</a>
+            <a class="btn btn--primary" href="#booking-form">Записаться</a>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="booking-form">
+      <div class="container">
+        <div class="section__head">
+          <h2>Записаться на консультацию</h2>
+          <p>Оставьте имя и контакт (Telegram или телефон) — свяжусь и согласуем время.</p>
+        </div>
+
+        <form class="lead-form" id="leadForm" action="https://formspree.io/f/xeakorrn" method="POST">
+          <div class="form-row">
+            <label class="field">
+              <span>Имя</span>
+              <input type="text" name="name" required placeholder="Ваше имя" />
+            </label>
+
+            <label class="field">
+              <span>Telegram или телефон</span>
+              <input type="text" name="contact" required placeholder="@username или +7..." />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Тариф</span>
+            <select name="tariff">
+              <option value="Карьерная консультация (10 000 ₽)">Карьерная консультация — 10 000 ₽</option>
+              <option value="Подготовка к поиску работы «под ключ» (28 000 ₽)">Подготовка к поиску работы «под ключ» (3 встречи) — 28 000 ₽</option>
+              <option value="Готовое резюме + сопроводительное письмо (12 000 ₽)">Готовое резюме + сопроводительное письмо — 12 000 ₽</option>
+              <option value="Резюме + письмо + консультация (15 000 ₽)">Готовое резюме + сопроводительное письмо + консультация — 15 000 ₽</option>
+              <option value="Готовое резюме (10 000 ₽)">Готовое резюме — 10 000 ₽</option>
+              <option value="Подготовка к интервью (11 000 ₽)">Подготовка к интервью или репетиция онлайн — 11 000 ₽</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Комментарий (необязательно)</span>
+            <textarea name="message" rows="3" placeholder="Коротко о задаче или удобном времени"></textarea>
+          </label>
+
+          <div class="hp-field" aria-hidden="true">
+            <label>Не заполняйте это поле
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+            </label>
+          </div>
+
+          <div class="form-footer">
+            <button class="btn btn--primary" type="submit">Отправить заявку</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </div>
+        </form>
       </div>
     </section>
 
     <section class="section cta" id="contact">
       <div class="container cta__box">
         <div>
-          <h2>Запись на консультацию</h2>
-          <p>Напишите коротко о вашей цели и текущей роли — подберём удобное время для встречи.</p>
+          <h2>Нужен быстрый контакт?</h2>
+          <p>Если удобнее написать напрямую в мессенджер — переходите в Telegram.</p>
         </div>
         <a class="btn btn--primary" href="https://t.me/your_username" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
       </div>

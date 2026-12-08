@@ -125,6 +125,8 @@ a {
   font-weight: 600;
   font-size: 0.95rem;
   transition: background-color 0.2s ease, transform 0.15s ease;
+  cursor: pointer;
+  border: none;
 }
 
 .btn--primary {
@@ -191,7 +193,8 @@ a {
 .metric-card,
 .expert-card,
 .card,
-.cta__box {
+.cta__box,
+.lead-form {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -308,6 +311,70 @@ a {
   width: 100%;
 }
 
+.lead-form {
+  padding: 28px;
+  max-width: 720px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: 2px solid rgba(29, 78, 216, 0.25);
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.form-footer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.form-status {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
 .cta__box {
   padding: 32px;
   display: flex;
@@ -346,7 +413,8 @@ a {
     display: none;
   }
 
-  .metrics {
+  .metrics,
+  .form-row {
     grid-template-columns: 1fr;
   }
 }
